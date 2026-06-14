@@ -1,0 +1,13 @@
+/* DESKTOP FIRST */
+@media (width >=770px) {
+    * {
+        margin: 0px;
+        padding: 0;
+    }
+
+    html,
+    body {
+        font-family: "ABC Repro", sans-serif;
+        overflow-x: hidden;
+    }
+}

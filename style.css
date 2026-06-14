@@ -1291,4 +1291,290 @@
         margin-top: 150px;
         margin-left: -30px;
     }
+
+    footer {
+        padding: 100px 40px 40px;
+        background-color: rgb(241, 245, 249);
+    }
+
+    footer .footer_cta_container {
+        max-width: 1200px;
+        margin: 0 auto 80px;
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 100px;
+    }
+
+    footer .footer_cta_container .footer_cta_free .footer_cta_free_title,
+    footer .footer_cta_container .footer_cta_free .footer_cta_support_title,
+    footer .footer_cta_container .footer_cta_support .footer_cta_free_title,
+    footer .footer_cta_container .footer_cta_support .footer_cta_support_title {
+        font-size: 32px;
+        font-weight: 500;
+        color: rgb(10, 14, 18);
+        margin-bottom: 20px;
+        line-height: 1.2;
+    }
+
+    footer .footer_cta_container .footer_cta_free .footer_cta_links,
+    footer .footer_cta_container .footer_cta_support .footer_cta_links {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+        margin-bottom: 30px;
+    }
+
+    footer .footer_cta_container .footer_cta_free .footer_cta_links .footer_cta_link_text,
+    footer .footer_cta_container .footer_cta_support .footer_cta_links .footer_cta_link_text {
+        font-size: 16px;
+        font-weight: 400;
+        color: rgb(10, 14, 18);
+    }
+
+    footer .footer_cta_container .footer_cta_free .footer_cta_support_text,
+    footer .footer_cta_container .footer_cta_support .footer_cta_support_text {
+        font-size: 16px;
+        font-weight: 400;
+        color: rgb(76, 88, 100);
+        line-height: 1.6;
+        margin-bottom: 30px;
+        max-width: 500px;
+    }
+
+    footer .footer_cta_container .footer_cta_free button,
+    footer .footer_cta_container .footer_cta_support button {
+        width: fit-content;
+        display: inline-flex;
+        align-items: center;
+        gap: 12px;
+        padding: 14px 24px;
+        border-radius: 8px;
+        border: none;
+        cursor: pointer;
+        font-size: 16px;
+        font-weight: 500;
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    footer .footer_cta_container .footer_cta_free button:hover,
+    footer .footer_cta_container .footer_cta_support button:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    }
+
+    footer .footer_cta_container .footer_cta_free button span,
+    footer .footer_cta_container .footer_cta_support button span {
+        order: 1;
+    }
+
+    footer .footer_cta_container .footer_cta_free button .img_button_free_container,
+    footer .footer_cta_container .footer_cta_support button .img_button_free_container {
+        order: 2;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 48px;
+        height: 28px;
+        background-color: rgb(0, 170, 207);
+        border-radius: 6px;
+    }
+
+    footer .footer_cta_container .footer_cta_free button .img_button_free_container img,
+    footer .footer_cta_container .footer_cta_support button .img_button_free_container img {
+        width: 12px;
+        height: 12px;
+    }
+
+    footer .footer_cta_container .footer_cta_free button .img_button_247_container,
+    footer .footer_cta_container .footer_cta_support button .img_button_247_container {
+        order: 2;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 48px;
+        height: 28px;
+        background-color: white;
+        border-radius: 6px;
+    }
+
+    footer .footer_cta_container .footer_cta_free button .img_button_247_container img,
+    footer .footer_cta_container .footer_cta_support button .img_button_247_container img {
+        width: 12px;
+        height: 12px;
+    }
+
+    footer .footer_cta_container .footer_cta_free button {
+        background-color: rgb(23, 213, 255);
+        color: rgb(10, 14, 18);
+        width: 139px;
+        height: 56px;
+    }
+
+    footer .footer_cta_container .footer_cta_support button {
+        background-color: rgb(223, 228, 234);
+        color: rgb(10, 14, 18);
+        width: 244px;
+        height: 56px;
+    }
+
+    footer .footer_sections {
+        max-width: 1200px;
+        margin: 0 auto;
+        border-top: 1px solid rgb(203, 213, 224);
+        padding: 60px 0;
+        display: grid;
+        grid-template-columns: 2fr 1fr 1fr;
+        gap: 80px;
+    }
+
+    footer .footer_accordion {
+        padding: 0;
+        border-top: none;
+    }
+
+    footer .footer_accordion .footer_accordion_title {
+        display: none;
+    }
+
+    footer .footer_accordion .footer_accordion_arrow {
+        display: none;
+    }
+
+    footer .footer_accordion .footer_accordion_content {
+        display: flex;
+        gap: 60px;
+    }
+
+    footer .footer_accordion .footer_accordion_content .footer_accordion_column {
+        display: flex;
+        flex-direction: column;
+    }
+
+    footer .footer_accordion .footer_accordion_content .footer_accordion_column h3 {
+        font-size: 16px;
+        font-weight: 600;
+        color: rgb(10, 14, 18);
+        margin: 0 0 8px 0;
+    }
+
+    footer .footer_accordion .footer_accordion_content .footer_accordion_column .resources_heading {
+        width: 208px;
+        color: rgb(10, 14, 18);
+        font-size: 24px;
+        font-weight: 500;
+        margin-top: -25px;
+    }
+
+    footer .footer_accordion .footer_accordion_content .footer_accordion_column .company_heading {
+        width: 208px;
+        color: rgb(10, 14, 18);
+        font-size: 24px;
+        font-weight: 500;
+        margin-top: -25px;
+    }
+
+    footer .footer_accordion .footer_accordion_content .footer_accordion_column .products_heading {
+        color: rgb(10, 14, 18);
+        font-size: 24px;
+        font-weight: 500;
+        margin-top: -40px;
+    }
+
+    footer .footer_accordion .footer_accordion_content .footer_accordion_column a {
+        font-size: 14px;
+        font-weight: 400;
+        color: rgb(76, 88, 100);
+        text-decoration: none;
+        transition: color 0.2s ease;
+        width: 183px;
+    }
+
+    footer .footer_accordion .footer_accordion_content .footer_accordion_column a:hover {
+        color: rgb(10, 14, 18);
+    }
+
+    footer .social_and_language {
+        max-width: 1200px;
+        margin: 0px auto 0;
+        padding: 30px 0 40px;
+        display: flex;
+        align-items: center;
+        gap: 40px;
+    }
+
+    footer .social_and_language .social_links {
+        display: flex;
+        gap: 20px;
+    }
+
+    footer .social_and_language .social_links img {
+        width: 24px;
+        height: 24px;
+        cursor: pointer;
+        transition: opacity 0.3s ease;
+    }
+
+    footer .social_and_language .social_links img:hover {
+        opacity: 0.7;
+    }
+
+    footer .social_and_language .language_selector {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+    }
+
+    footer .social_and_language .language_selector label {
+        font-size: 14px;
+        font-weight: 400;
+        color: rgb(61, 71, 81);
+        cursor: pointer;
+    }
+
+    footer .social_and_language .language_selector select {
+        background-color: rgb(241, 245, 249);
+        border: 1px solid rgb(203, 213, 224);
+        padding: 4px 8px;
+        font-size: 14px;
+        font-weight: 400;
+        color: rgb(61, 71, 81);
+        cursor: pointer;
+        border-radius: 4px;
+        outline: none;
+    }
+
+    footer .social_and_language .footer_right {
+        text-align: left;
+        margin-left: auto;
+    }
+
+    footer .social_and_language .footer_right .copyright {
+        font-size: 14px;
+        font-weight: 400;
+        color: rgb(61, 71, 81);
+        line-height: 1.6;
+        margin-bottom: 8px;
+    }
+
+    footer .social_and_language .footer_right .footer_links {
+        font-size: 14px;
+        font-weight: 400;
+        color: rgb(61, 71, 81);
+        line-height: 1.6;
+    }
+
+    footer .social_and_language .footer_right .footer_links a {
+        color: rgb(61, 71, 81);
+        text-decoration: none;
+        transition: color 0.3s ease;
+    }
+
+    footer .social_and_language .footer_right .footer_links a:hover {
+        color: rgb(10, 14, 18);
+    }
+
+    footer .social_and_language .footer_right .footer_links a:not(:last-child)::after {
+        content: ' | ';
+        margin: 0 4px;
+    }
 }

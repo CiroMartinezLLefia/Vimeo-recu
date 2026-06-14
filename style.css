@@ -10,4 +10,128 @@
         font-family: "ABC Repro", sans-serif;
         overflow-x: hidden;
     }
+
+    nav {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        position: fixed;
+        background-color: rgb(223, 228, 234);
+        top: 0;
+        width: 100%;
+        z-index: 1000;
+        max-width: 100%;
+        padding: 20px 0;
+        border-bottom-left-radius: 20px;
+        border-bottom-right-radius: 20px;
+    }
+
+    nav .header_logo_container {
+        display: flex;
+        align-items: center;
+        margin-left: calc((100vw - 1400px) / 2);
+    }
+
+    nav .logo {
+        width: 98px;
+        height: 52px;
+    }
+
+    nav .header_options {
+        display: flex;
+        align-items: center;
+        gap: 16px;
+        margin-right: calc((100vw - 1400px) / 2);
+    }
+
+    nav .header_options .btn_contact_sales {
+        background: transparent;
+        border: none;
+        font-size: 16px;
+        font-family: "ABC Repro";
+        color: rgb(10, 14, 18);
+        font-weight: 500;
+        cursor: pointer;
+        padding: 8px 12px;
+    }
+
+    nav .header_options .btn_contact_sales:hover {
+        color: rgb(61, 71, 81);
+    }
+
+    nav .header_options .btn_login {
+        background: transparent;
+        border: none;
+        font-size: 16px;
+        font-family: "ABC Repro";
+        color: rgb(10, 14, 18);
+        font-weight: 500;
+        cursor: pointer;
+        padding: 8px 12px;
+    }
+
+    nav .header_options .btn_login:hover {
+        color: rgb(61, 71, 81);
+    }
+
+    nav .header_options .btn_join {
+        background-color: white;
+        border: none;
+        width: 139px;
+        height: 56px;
+        padding: 8px 8px 8px 20px;
+        border-radius: 25px;
+        font-size: 16px;
+        font-family: "ABC Repro";
+        color: rgb(10, 14, 18);
+        font-weight: 500;
+        cursor: pointer;
+        display: flex;
+        align-items: center;
+        gap: 12px;
+    }
+
+    nav .header_options .btn_join:hover {
+        background-color: rgb(220, 225, 230);
+    }
+
+    nav .header_options .btn_join .arrow {
+        background-color: rgb(23, 213, 255);
+        border-radius: 6px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 18px;
+        padding: 0 14px;
+    }
+
+    nav .header_options .btn_options {
+        display: none;
+    }
+
+    nav .nav_links {
+        display: flex;
+        align-items: center;
+        gap: 32px;
+        margin-left: -450px;
+    }
+
+    nav .nav_links .nav_link {
+        text-decoration: none;
+        color: rgb(10, 14, 18);
+        font-size: 16px;
+        font-weight: 500;
+        cursor: pointer;
+        display: flex;
+        align-items: center;
+        gap: 4px;
+    }
+
+    nav .nav_links .nav_link:hover {
+        color: rgb(61, 71, 81);
+    }
+
+    nav .nav_links .nav_link .dropdown_arrow {
+        font-size: 10px;
+    }
 }

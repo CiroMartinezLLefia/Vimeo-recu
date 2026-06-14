@@ -783,14 +783,14 @@
     }
 
     .ai_features_section video {
-        width: 850px;
-        height: 650px;
+        width: 650px;
+        height: auto;
         object-fit: cover;
         border-radius: 20px;
         float: right;
         order: 2;
-        margin-left: 200px;
-        margin-top: -50px;
+        margin-left: 1100px;
+        margin-top: -100px;
     }
 
     .ai_features_section .details_container_1,
